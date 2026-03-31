@@ -23,6 +23,9 @@ dependencies:
   http: ^1.2.2
   shared_preferences: ^2.2.3
 
+  # Connectivity (offline detection)
+  connectivity_plus: ^6.0.3
+
 dev_dependencies:
   flutter_test:
     sdk: flutter
@@ -38,6 +41,7 @@ flutter:
   - assets/models/leafshield_model.tflite
   - assets/icon/icon.png
   - assets/splash/brand.png
+  - assets/data/diseases.json
 
 flutter_launcher_icons:
   android: true

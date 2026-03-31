@@ -1,0 +1,72 @@
+{
+  "Tomato___Bacterial_spot": {
+    "slug": "bacterial_spot",
+    "name": "Bacterial spot",
+    "symptoms": "Small water-soaked spots on leaves that turn dark brown/black; may have yellow halo.",
+    "prevention": "Use disease-free seeds, avoid overhead irrigation, rotate crops, sanitize tools.",
+    "treatment": "Remove infected leaves; copper-based sprays may help; follow local agriculture guidance."
+  },
+  "Tomato___Early_blight": {
+    "slug": "early_blight",
+    "name": "Early blight",
+    "symptoms": "Brown circular lesions with concentric rings ('target' pattern), usually on older leaves.",
+    "prevention": "Crop rotation, mulch to reduce soil splash, proper spacing for airflow.",
+    "treatment": "Remove infected leaves; apply recommended fungicide if severe; avoid wetting foliage."
+  },
+  "Tomato___Late_blight": {
+    "slug": "late_blight",
+    "name": "Late blight",
+    "symptoms": "Large irregular dark lesions, often with pale border; white fungal growth under leaf in humid conditions.",
+    "prevention": "Avoid overhead watering, improve airflow, remove volunteer plants, monitor weather.",
+    "treatment": "Remove infected plants/leaves; apply recommended fungicide early; consult local extension."
+  },
+  "Tomato___Leaf_Mold": {
+    "slug": "leaf_mold",
+    "name": "Leaf mold",
+    "symptoms": "Yellow spots on upper leaf surface; olive-green/brown mold on underside.",
+    "prevention": "Reduce humidity, improve ventilation, avoid overcrowding.",
+    "treatment": "Remove infected leaves; apply appropriate fungicide if needed."
+  },
+  "Tomato___Septoria_leaf_spot": {
+    "slug": "septoria_leaf_spot",
+    "name": "Septoria leaf spot",
+    "symptoms": "Many small circular spots with dark border and light center; black dots may appear in spots.",
+    "prevention": "Remove plant debris, rotate crops, mulch, avoid overhead irrigation.",
+    "treatment": "Remove infected leaves; fungicide may be required in severe cases."
+  },
+  "Tomato___Spider_mites Two-spotted_spider_mite": {
+    "slug": "spider_mites",
+    "name": "Spider mites",
+    "symptoms": "Fine webbing; tiny yellow/white speckling; leaves may dry and drop.",
+    "prevention": "Keep field dust down, monitor undersides of leaves, encourage natural predators.",
+    "treatment": "Spray water on undersides; use miticide/soap if severe; follow local recommendations."
+  },
+  "Tomato___Target_Spot": {
+    "slug": "target_spot",
+    "name": "Target spot",
+    "symptoms": "Brown lesions with concentric rings; may resemble early blight but often smaller and more numerous.",
+    "prevention": "Good airflow, remove infected debris, avoid wet foliage.",
+    "treatment": "Remove infected leaves; apply suitable fungicide if spreading."
+  },
+  "Tomato___Tomato_Yellow_Leaf_Curl_Virus": {
+    "slug": "tomato_yellow_leaf_curl_virus",
+    "name": "Tomato yellow leaf curl virus",
+    "symptoms": "Upward curling leaves, yellowing, stunted growth; often associated with whiteflies.",
+    "prevention": "Control whiteflies, use netting/reflective mulch, resistant varieties.",
+    "treatment": "No cure; remove infected plants; manage whiteflies."
+  },
+  "Tomato___Tomato_mosaic_virus": {
+    "slug": "tomato_mosaic_virus",
+    "name": "Tomato mosaic virus",
+    "symptoms": "Mottled light/dark green mosaic pattern; leaf distortion; reduced growth.",
+    "prevention": "Use resistant varieties, sanitize hands/tools, avoid tobacco contamination.",
+    "treatment": "No cure; remove infected plants to reduce spread."
+  },
+  "Tomato___healthy": {
+    "slug": "healthy",
+    "name": "Healthy",
+    "symptoms": "No visible disease symptoms; leaf is uniformly green and intact.",
+    "prevention": "Maintain good nutrition, irrigation, and pest monitoring.",
+    "treatment": "No treatment needed."
+  }
+}

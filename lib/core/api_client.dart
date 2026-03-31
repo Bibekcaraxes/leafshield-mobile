@@ -16,6 +16,8 @@ class ApiClient {
     return headers;
   }
 
+  static bool isUnauthorized(http.Response res) => res.statusCode == 401;
+
   static Future<http.Response> postJson(
     String path,
     Map<String, dynamic> body, {

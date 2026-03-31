@@ -1,6 +1,7 @@
 import 'dart:convert';
 import 'package:flutter/material.dart';
 import 'package:leafshield_tomato_ai/core/api_client.dart';
+import 'package:leafshield_tomato_ai/core/token_store.dart';
 
 class HistoryScreen extends StatefulWidget {
   const HistoryScreen({super.key});
@@ -33,10 +34,26 @@ class _HistoryScreenState extends State<HistoryScreen> {
 
     try {
       final res = await ApiClient.get("/api/scans", auth: true);
+
+      // Handle token expired / unauthorized
+      if (ApiClient.isUnauthorized(res)) {
+        await TokenStore.clearToken();
+        if (!mounted) return;
+
+        ScaffoldMessenger.of(context).showSnackBar(
+          const SnackBar(content: Text("Session expired. Please login again.")),
+        );
+
+        // Navigate to root (Splash/Login)
+        Navigator.of(context).pushNamedAndRemoveUntil("/", (route) => false);
+        return;
+      }
+
       if (res.statusCode != 200) {
         setState(() => error = res.body);
         return;
       }
+
       scans = jsonDecode(res.body) as List<dynamic>;
     } catch (e) {
       error = e.toString();
@@ -52,8 +69,14 @@ class _HistoryScreenState extends State<HistoryScreen> {
         title: const Text("Clear history?"),
         content: const Text("This will delete all your scan history."),
         actions: [
-          TextButton(onPressed: () => Navigator.pop(context, false), child: const Text("Cancel")),
-          ElevatedButton(onPressed: () => Navigator.pop(context, true), child: const Text("Delete")),
+          TextButton(
+            onPressed: () => Navigator.pop(context, false),
+            child: const Text("Cancel"),
+          ),
+          ElevatedButton(
+            onPressed: () => Navigator.pop(context, true),
+            child: const Text("Delete"),
+          ),
         ],
       ),
     );
@@ -66,9 +89,20 @@ class _HistoryScreenState extends State<HistoryScreen> {
     });
 
     try {
-      // We don't have delete in ApiClient, so use postJson workaround? Better: add a delete method.
-      // We'll call http DELETE via ApiClient.get-style quickly by adding delete support.
       final res = await ApiClient.delete("/api/scans", auth: true);
+
+      // Handle token expired / unauthorized
+      if (ApiClient.isUnauthorized(res)) {
+        await TokenStore.clearToken();
+        if (!mounted) return;
+
+        ScaffoldMessenger.of(context).showSnackBar(
+          const SnackBar(content: Text("Session expired. Please login again.")),
+        );
+
+        Navigator.of(context).pushNamedAndRemoveUntil("/", (route) => false);
+        return;
+      }
 
       if (res.statusCode != 200) {
         setState(() => error = res.body);
@@ -76,6 +110,7 @@ class _HistoryScreenState extends State<HistoryScreen> {
       }
 
       scans = [];
+
       if (!mounted) return;
       ScaffoldMessenger.of(context).showSnackBar(
         const SnackBar(content: Text("History cleared")),
@@ -112,7 +147,8 @@ class _HistoryScreenState extends State<HistoryScreen> {
                         itemCount: scans.length,
                         itemBuilder: (_, i) {
                           final s = scans[i] as Map<String, dynamic>;
-                          final title = (s["disease_name"] ?? s["predicted_label"] ?? "").toString();
+                          final title =
+                              (s["disease_name"] ?? s["predicted_label"] ?? "").toString();
                           final conf = (s["confidence"] ?? "").toString();
                           final dt = _formatIso(s["created_at"]?.toString());
 
