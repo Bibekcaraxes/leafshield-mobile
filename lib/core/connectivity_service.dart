@@ -6,10 +6,15 @@ class ConnectivityService {
 
   static Future<bool> isOnline() async {
     final result = await _connectivity.checkConnectivity();
-    return result != ConnectivityResult.none;
+    return result.contains(ConnectivityResult.wifi) ||
+        result.contains(ConnectivityResult.mobile) ||
+        result.contains(ConnectivityResult.ethernet);
   }
 
   static Stream<bool> get onStatusChange => _connectivity
       .onConnectivityChanged
-      .map((result) => result != ConnectivityResult.none);
+      .map((result) =>
+          result.contains(ConnectivityResult.wifi) ||
+          result.contains(ConnectivityResult.mobile) ||
+          result.contains(ConnectivityResult.ethernet));
 }

@@ -11,13 +11,11 @@ class OfflineDiseaseService {
     return _cache!;
   }
 
-  // Get by model label e.g. "Tomato___Late_blight"
   static Future<Map<String, dynamic>?> getByLabel(String modelLabel) async {
     final all = await _loadAll();
     return all[modelLabel] as Map<String, dynamic>?;
   }
 
-  // Get by slug e.g. "late_blight"
   static Future<Map<String, dynamic>?> getBySlug(String slug) async {
     final all = await _loadAll();
     for (final entry in all.values) {
@@ -27,7 +25,6 @@ class OfflineDiseaseService {
     return null;
   }
 
-  // Get all diseases as list
   static Future<List<Map<String, dynamic>>> getAll() async {
     final all = await _loadAll();
     return all.values.map((e) => e as Map<String, dynamic>).toList();

@@ -5,8 +5,8 @@ PROJECT EXPORT FOR LLMs
 PROJECT INFORMATION:
 --------------------------------------------------
 Project Name: leafshield_tomato_ai
-Generated On: 2026-03-30 13:09:56 (Asia/Katmandu / GMT+06:45)
-Total Files Processed: 176
+Generated On: 2026-04-01 11:46:35 (Asia/Katmandu / GMT+06:45)
+Total Files Processed: 184
 Export Tool: Easy Whole Project to Single Text File for LLMs v1.1.0
 Tool Author: Jota / José Guilherme Pandolfi
 
@@ -32,7 +32,7 @@ PROJECT STRUCTURE
 │   │   │   │   │   └── 📁 io/
 │   │   │   │   │       └── 📁 flutter/
 │   │   │   │   │           └── 📁 plugins/
-│   │   │   │   │               └── 📄 GeneratedPluginRegistrant.java (1.91 KB)
+│   │   │   │   │               └── 📄 GeneratedPluginRegistrant.java (2.17 KB)
 │   │   │   │   ├── 📁 kotlin/
 │   │   │   │   │   └── 📁 com/
 │   │   │   │   │       └── 📁 example/
@@ -90,7 +90,7 @@ PROJECT STRUCTURE
 │   └── 📄 settings.gradle.kts (798 B)
 ├── 📁 assets/
 │   ├── 📁 data/
-│   │   └── 📄 diseases.json (3.78 KB)
+│   │   └── 📄 diseases.json (11.95 KB)
 │   ├── 📁 icon/
 │   │   └── 📄 icon.png (942.11 KB)
 │   ├── 📁 models/
@@ -140,7 +140,7 @@ PROJECT STRUCTURE
 │   │   │   └── 📄 Main.storyboard (1.59 KB)
 │   │   ├── 📄 AppDelegate.swift (404 B)
 │   │   ├── 📄 GeneratedPluginRegistrant.h (378 B)
-│   │   ├── 📄 GeneratedPluginRegistrant.m (1.27 KB)
+│   │   ├── 📄 GeneratedPluginRegistrant.m (1.53 KB)
 │   │   ├── 📄 Info.plist (1.71 KB)
 │   │   └── 📄 Runner-Bridging-Header.h (39 B)
 │   ├── 📁 Runner.xcodeproj/
@@ -164,32 +164,40 @@ PROJECT STRUCTURE
 │   ├── 📁 core/
 │   │   ├── 📄 api_client.dart (1.24 KB)
 │   │   ├── 📄 config.dart (84 B)
-│   │   ├── 📄 connectivity_service.dart (483 B)
+│   │   ├── 📄 connectivity_service.dart (736 B)
+│   │   ├── 📄 error_handler.dart (1.6 KB)
 │   │   ├── 📄 guidance_cache.dart (682 B)
+│   │   ├── 📄 language_provider.dart (1.08 KB)
 │   │   ├── 📄 local_scan_queue.dart (959 B)
 │   │   ├── 📄 offline_banner.dart (1.64 KB)
-│   │   ├── 📄 offline_disease_service.dart (1.1 KB)
+│   │   ├── 📄 offline_disease_service.dart (1010 B)
 │   │   ├── 📄 sync_service.dart (870 B)
 │   │   ├── 📄 theme.dart (1.84 KB)
 │   │   └── 📄 token_store.dart (594 B)
 │   ├── 📁 features/
 │   │   ├── 📁 auth/
-│   │   │   ├── 📄 login_screen.dart (3.13 KB)
-│   │   │   └── 📄 register_screen.dart (2.73 KB)
+│   │   │   ├── 📄 login_screen.dart (13.34 KB)
+│   │   │   └── 📄 register_screen.dart (10.68 KB)
 │   │   ├── 📁 history/
-│   │   │   └── 📄 history_screen.dart (4.74 KB)
+│   │   │   └── 📄 history_screen.dart (10.96 KB)
 │   │   └── 📁 scan/
 │   │       ├── 📄 model_labels.dart (364 B)
-│   │       ├── 📄 result_screen.dart (6.56 KB)
+│   │       ├── 📄 result_screen.dart (14.38 KB)
 │   │       ├── 📄 scan_screen.dart (4.63 KB)
 │   │       └── 📄 tflite_service.dart (2.9 KB)
+│   ├── 📁 l10n/
+│   │   ├── 📄 app_en.arb (3.03 KB)
+│   │   ├── 📄 app_localizations_en.dart (3.94 KB)
+│   │   ├── 📄 app_localizations_ne.dart (6.41 KB)
+│   │   ├── 📄 app_localizations.dart (12.91 KB)
+│   │   └── 📄 app_ne.arb (6.38 KB)
 │   ├── 📁 ui/
 │   │   └── 📁 home/
-│   │       ├── 📄 disease_detail_screen.dart (2.37 KB)
-│   │       └── 📄 home_page.dart (7.11 KB)
+│   │       ├── 📄 disease_detail_screen.dart (11.74 KB)
+│   │       └── 📄 home_page.dart (20.73 KB)
 │   ├── 📄 app_shell.dart (3.95 KB)
-│   ├── 📄 main.dart (4.45 KB)
-│   └── 📄 splash_screen.dart (2.65 KB)
+│   ├── 📄 main.dart (1.51 KB)
+│   └── 📄 splash_screen.dart (5.71 KB)
 ├── 📁 linux/
 │   ├── 📁 flutter/
 │   │   ├── 📁 ephemeral/
@@ -210,7 +218,7 @@ PROJECT STRUCTURE
 │   │   │   └── 📄 Flutter-Generated.xcconfig (440 B)
 │   │   ├── 📄 Flutter-Debug.xcconfig (49 B)
 │   │   ├── 📄 Flutter-Release.xcconfig (49 B)
-│   │   └── 📄 GeneratedPluginRegistrant.swift (399 B)
+│   │   └── 📄 GeneratedPluginRegistrant.swift (521 B)
 │   ├── 📁 Runner/
 │   │   ├── 📁 Assets.xcassets/
 │   │   │   └── 📁 AppIcon.appiconset/
@@ -273,9 +281,9 @@ PROJECT STRUCTURE
 │   ├── 📁 flutter/
 │   │   ├── 📁 ephemeral/
 │   │   ├── 📄 CMakeLists.txt (3.76 KB)
-│   │   ├── 📄 generated_plugin_registrant.cc (328 B)
+│   │   ├── 📄 generated_plugin_registrant.cc (519 B)
 │   │   ├── 📄 generated_plugin_registrant.h (302 B)
-│   │   └── 📄 generated_plugins.cmake (784 B)
+│   │   └── 📄 generated_plugins.cmake (804 B)
 │   ├── 📁 runner/
 │   │   ├── 📁 resources/
 │   │   │   └── 📄 app_icon.ico (32.98 KB)
@@ -292,24 +300,25 @@ PROJECT STRUCTURE
 │   │   └── 📄 win32_window.h (3.54 KB)
 │   └── 📄 CMakeLists.txt (4.18 KB)
 ├── 📄 analysis_options.yaml (1.41 KB)
+├── 📄 l10n.yaml (98 B)
 ├── 📄 leafshield_tomato_ai.iml (859 B)
-├── 📄 pubspec.lock (19.73 KB)
-├── 📄 pubspec.yaml (1.11 KB)
+├── 📄 pubspec.lock (21 KB)
+├── 📄 pubspec.yaml (1.18 KB)
 └── 📄 README.md (579 B)
 
 ================================================================================
 PROJECT STATISTICS
 ================================================================================
-Total Files: 176
-Total Directories: 98
-Text Files: 59
-Binary Files: 117
-Total Size: 90.84 MB
+Total Files: 184
+Total Directories: 99
+Text Files: 60
+Binary Files: 124
+Total Size: 90.93 MB
 
 FILE TYPES DISTRIBUTION:
 ------------------------------
 .png            : 48
-.dart           : 23
+.dart           : 28
 .xcconfig       : 10
 .xml            : 9
 .h              : 9
@@ -322,6 +331,7 @@ FILE TYPES DISTRIBUTION:
 .kts            : 3
 .properties     : 3
 .xcworkspacedata : 3
+.yaml           : 3
 no extension    : 2
 .iml            : 2
 .sh             : 2
@@ -330,9 +340,9 @@ no extension    : 2
 .xcsettings     : 2
 .xcscheme       : 2
 .pbxproj        : 2
+.arb            : 2
 .cmake          : 2
 .entitlements   : 2
-.yaml           : 2
 .java           : 1
 .kt             : 1
 .jar            : 1
@@ -388,15 +398,15 @@ FILE: android/app/src/main/java/io/flutter/plugins/GeneratedPluginRegistrant.jav
 
 FILE INFORMATION:
 ----------------------------------------
-Size: 1.91 KB
+Size: 2.17 KB
 Extension: .java
 Language: java
 Location: android/app/src/main/java/io/flutter/plugins/GeneratedPluginRegistrant.java
 Relative Path: android/app/src/main/java/io/flutter/plugins
 Created: 2026-01-11 10:45:35 (Asia/Katmandu / GMT+06:45)
-Modified: 2026-02-19 14:08:51 (Asia/Katmandu / GMT+06:45)
-MD5: 227626290b5c1128b129261d4e3433fd
-SHA256: 5699a9ed2774ca98c2a5ba4db765c8efc1abe0bc18d112a296b691e46e987b01
+Modified: 2026-04-01 06:32:41 (Asia/Katmandu / GMT+06:45)
+MD5: 4de58add8a3156453d3fb87912e3226f
+SHA256: da0dee74e4eba0293bf06f1f4a0573a397b151d9f6099462c3c90675d3ac9680
 Encoding: ASCII
 
 FILE CONTENT:
@@ -422,6 +432,11 @@ public final class GeneratedPluginRegistrant {
       flutterEngine.getPlugins().add(new io.flutter.plugins.camerax.CameraAndroidCameraxPlugin());
     } catch (Exception e) {
       Log.e(TAG, "Error registering plugin camera_android_camerax, io.flutter.plugins.camerax.CameraAndroidCameraxPlugin", e);
+    }
+    try {
+      flutterEngine.getPlugins().add(new dev.fluttercommunity.plus.connectivity.ConnectivityPlugin());
+    } catch (Exception e) {
+      Log.e(TAG, "Error registering plugin connectivity_plus, dev.fluttercommunity.plus.connectivity.ConnectivityPlugin", e);
     }
     try {
       flutterEngine.getPlugins().add(new net.jonhanson.flutter_native_splash.FlutterNativeSplashPlugin());
@@ -767,7 +782,7 @@ Language: xml
 Location: android/app/src/main/AndroidManifest.xml
 Relative Path: android/app/src/main
 Created: 2026-01-11 10:45:33 (Asia/Katmandu / GMT+06:45)
-Modified: 2026-02-17 08:27:44 (Asia/Katmandu / GMT+06:45)
+Modified: 2026-04-01 11:37:58 (Asia/Katmandu / GMT+06:45)
 MD5: d15d216269a4548785a0a6d624dc203b
 SHA256: 393e0e50b0af0b3bdb6f4a3dd37effbfd635a022b982b9154bf478baaa3386b4
 Encoding: ASCII
@@ -1050,7 +1065,7 @@ Language: text
 Location: android/local.properties
 Relative Path: android
 Created: 2026-01-11 10:45:34 (Asia/Katmandu / GMT+06:45)
-Modified: 2026-02-19 14:08:51 (Asia/Katmandu / GMT+06:45)
+Modified: 2026-04-01 06:32:44 (Asia/Katmandu / GMT+06:45)
 MD5: 25f276de959061e77f0269deed46168c
 SHA256: 1425dc8c8d7bc07e5439baa4cb4a18e14c29d5c3a9217cca5de07bf9d6c621ae
 Encoding: ASCII
@@ -1080,16 +1095,16 @@ FILE: assets/data/diseases.json
 
 FILE INFORMATION:
 ----------------------------------------
-Size: 3.78 KB
+Size: 11.95 KB
 Extension: .json
 Language: json
 Location: assets/data/diseases.json
 Relative Path: assets/data
 Created: 2026-03-30 12:40:55 (Asia/Katmandu / GMT+06:45)
-Modified: 2026-03-30 13:09:55 (Asia/Katmandu / GMT+06:45)
-MD5: 3ae3103f22b6983eb13381371d48350f
-SHA256: 15b51e5d95b4539b1f224c4d11a9dba44a57e523e6010c2d9aaefa47c7834a90
-Encoding: ASCII
+Modified: 2026-04-01 11:14:18 (Asia/Katmandu / GMT+06:45)
+MD5: 20e436fc389c5e3625276a13cd36ca39
+SHA256: 94b7701730ac499b6ac1613fa31df99c8e0c3f4c816bbabd1d5bfa6a734245bb
+Encoding: UTF-8
 
 FILE CONTENT:
 ----------------------------------------
@@ -1097,72 +1112,112 @@ FILE CONTENT:
   "Tomato___Bacterial_spot": {
     "slug": "bacterial_spot",
     "name": "Bacterial spot",
+    "nameNe": "गोलभेंडाको ब्याक्टेरियल दाग रोग",
     "symptoms": "Small water-soaked spots on leaves that turn dark brown/black; may have yellow halo.",
+    "symptomsNe": "पातमा सानो पानी भिजेको दाग देखिन्छ जुन गाढा खैरो/कालो हुन्छ; पहेँलो घेरा हुन सक्छ।",
     "prevention": "Use disease-free seeds, avoid overhead irrigation, rotate crops, sanitize tools.",
-    "treatment": "Remove infected leaves; copper-based sprays may help; follow local agriculture guidance."
+    "preventionNe": "रोगमुक्त बीउ प्रयोग गर्नुहोस्, माथिबाट सिँचाइ नगर्नुहोस्, बाली फेरबदल गर्नुहोस्, औजार सफा राख्नुहोस्।",
+    "treatment": "Remove infected leaves; copper-based sprays may help; follow local agriculture guidance.",
+    "treatmentNe": "संक्रमित पातहरू हटाउनुहोस्; तामाको स्प्रे उपयोगी हुन सक्छ; स्थानीय कृषि मार्गदर्शन पालना गर्नुहोस्।"
   },
   "Tomato___Early_blight": {
     "slug": "early_blight",
     "name": "Early blight",
+    "nameNe": "गोलभेंडाको छिटो डढुवा रोग",
     "symptoms": "Brown circular lesions with concentric rings ('target' pattern), usually on older leaves.",
+    "symptomsNe": "पुराना पातमा गोलाकार खैरो दाग देखिन्छ जसमा एकाग्र घेराहरू हुन्छन् (लक्ष्य ढाँचा)।",
     "prevention": "Crop rotation, mulch to reduce soil splash, proper spacing for airflow.",
-    "treatment": "Remove infected leaves; apply recommended fungicide if severe; avoid wetting foliage."
+    "preventionNe": "बाली फेरबदल गर्नुहोस्, माटो छर्किनु कम गर्न मल्च प्रयोग गर्नुहोस्, हावा आवागमनको लागि उचित दूरी राख्नुहोस्।",
+    "treatment": "Remove infected leaves; apply recommended fungicide if severe; avoid wetting foliage.",
+    "treatmentNe": "संक्रमित पातहरू हटाउनुहोस्; गम्भीर भए सिफारिस गरिएको ढुसीनाशक प्रयोग गर्नुहोस्; पात भिजाउनु नगर्नुहोस्।"
   },
   "Tomato___Late_blight": {
     "slug": "late_blight",
     "name": "Late blight",
+    "nameNe": "गोलभेंडाको ढिलो डढुवा रोग",
     "symptoms": "Large irregular dark lesions, often with pale border; white fungal growth under leaf in humid conditions.",
+    "symptomsNe": "ठूलो अनियमित गाढा दाग, प्रायः फिक्का किनारा सहित; आर्द्र अवस्थामा पातको तल सेतो ढुसी उम्रन्छ।",
     "prevention": "Avoid overhead watering, improve airflow, remove volunteer plants, monitor weather.",
-    "treatment": "Remove infected plants/leaves; apply recommended fungicide early; consult local extension."
+    "preventionNe": "माथिबाट पानी नहाल्नुहोस्, हावा आवागमन सुधार गर्नुहोस्, अनावश्यक बोटहरू हटाउनुहोस्, मौसम अनुगमन गर्नुहोस्।",
+    "treatment": "Remove infected plants/leaves; apply recommended fungicide early; consult local extension.",
+    "treatmentNe": "संक्रमित बोट/पातहरू हटाउनुहोस्; चाँडै सिफारिस गरिएको ढुसीनाशक प्रयोग गर्नुहोस्; स्थानीय कृषि कार्यालयसँग परामर्श गर्नुहोस्।"
   },
   "Tomato___Leaf_Mold": {
     "slug": "leaf_mold",
     "name": "Leaf mold",
+    "nameNe": "गोलभेंडाको पातको ढुसी रोग",
     "symptoms": "Yellow spots on upper leaf surface; olive-green/brown mold on underside.",
+    "symptomsNe": "पातको माथिल्लो भागमा पहेँलो दाग; तल्लो भागमा जैतुन-हरियो/खैरो ढुसी।",
     "prevention": "Reduce humidity, improve ventilation, avoid overcrowding.",
-    "treatment": "Remove infected leaves; apply appropriate fungicide if needed."
+    "preventionNe": "आर्द्रता कम गर्नुहोस्, हावाको आवागमन सुधार गर्नुहोस्, बोटहरू धेरै नजिक नराख्नुहोस्।",
+    "treatment": "Remove infected leaves; apply appropriate fungicide if needed.",
+    "treatmentNe": "संक्रमित पातहरू हटाउनुहोस्; आवश्यक भए उपयुक्त ढुसीनाशक प्रयोग गर्नुहोस्।"
   },
   "Tomato___Septoria_leaf_spot": {
     "slug": "septoria_leaf_spot",
     "name": "Septoria leaf spot",
+    "nameNe": "गोलभेंडाको सेप्टोरिया पात दाग रोग",
     "symptoms": "Many small circular spots with dark border and light center; black dots may appear in spots.",
+    "symptomsNe": "गाढा किनारा र हल्का केन्द्र भएका धेरै सानो गोलाकार दागहरू; दागमा कालो थोप्लाहरू देखिन सक्छन्।",
     "prevention": "Remove plant debris, rotate crops, mulch, avoid overhead irrigation.",
-    "treatment": "Remove infected leaves; fungicide may be required in severe cases."
+    "preventionNe": "बिरुवाको अवशेष हटाउनुहोस्, बाली फेरबदल गर्नुहोस्, मल्च प्रयोग गर्नुहोस्, माथिबाट सिँचाइ नगर्नुहोस्।",
+    "treatment": "Remove infected leaves; fungicide may be required in severe cases.",
+    "treatmentNe": "संक्रमित पातहरू हटाउनुहोस्; गम्भीर अवस्थामा ढुसीनाशक आवश्यक हुन सक्छ।"
   },
   "Tomato___Spider_mites Two-spotted_spider_mite": {
     "slug": "spider_mites",
     "name": "Spider mites",
+    "nameNe": "गोलभेंडाको रातो माइट किरा",
     "symptoms": "Fine webbing; tiny yellow/white speckling; leaves may dry and drop.",
+    "symptomsNe": "महिन जालो; सानो पहेँलो/सेतो थोप्ला; पातहरू सुक्न र झर्न सक्छन्।",
     "prevention": "Keep field dust down, monitor undersides of leaves, encourage natural predators.",
-    "treatment": "Spray water on undersides; use miticide/soap if severe; follow local recommendations."
+    "preventionNe": "खेतमा धुलो कम राख्नुहोस्, पातको तल्लो भाग अनुगमन गर्नुहोस्, प्राकृतिक शिकारी किराहरूलाई प्रोत्साहन गर्नुहोस्।",
+    "treatment": "Spray water on undersides; use miticide/soap if severe; follow local recommendations.",
+    "treatmentNe": "तल्लो भागमा पानी छर्कनुहोस्; गम्भीर भए माइटनाशक/साबुन प्रयोग गर्नुहोस्; स्थानीय सिफारिस पालना गर्नुहोस्।"
   },
   "Tomato___Target_Spot": {
     "slug": "target_spot",
     "name": "Target spot",
+    "nameNe": "गोलभेंडाको गोलो दाग रोग",
     "symptoms": "Brown lesions with concentric rings; may resemble early blight but often smaller and more numerous.",
+    "symptomsNe": "एकाग्र घेरा भएका खैरो दागहरू; अर्ली ब्लाइट जस्तो देखिन सक्छ तर प्रायः सानो र धेरै संख्यामा हुन्छ।",
     "prevention": "Good airflow, remove infected debris, avoid wet foliage.",
-    "treatment": "Remove infected leaves; apply suitable fungicide if spreading."
+    "preventionNe": "राम्रो हावा आवागमन, संक्रमित अवशेष हटाउनुहोस्, पात भिजाउनु नगर्नुहोस्।",
+    "treatment": "Remove infected leaves; apply suitable fungicide if spreading.",
+    "treatmentNe": "संक्रमित पातहरू हटाउनुहोस्; फैलिरहेको भए उपयुक्त ढुसीनाशक प्रयोग गर्नुहोस्।"
   },
   "Tomato___Tomato_Yellow_Leaf_Curl_Virus": {
     "slug": "tomato_yellow_leaf_curl_virus",
     "name": "Tomato yellow leaf curl virus",
+    "nameNe": "गोलभेंडाको पात मुडिने भाइरस रोग",
     "symptoms": "Upward curling leaves, yellowing, stunted growth; often associated with whiteflies.",
+    "symptomsNe": "पातहरू माथितिर मुडिन्छन्, पहेँलिन्छन्, बोट ठिक्क बढ्दैन; प्रायः सेतो झिँगासँग सम्बन्धित।",
     "prevention": "Control whiteflies, use netting/reflective mulch, resistant varieties.",
-    "treatment": "No cure; remove infected plants; manage whiteflies."
+    "preventionNe": "सेतो झिँगा नियन्त्रण गर्नुहोस्, जाली/परावर्तक मल्च प्रयोग गर्नुहोस्, प्रतिरोधी जातहरू रोप्नुहोस्।",
+    "treatment": "No cure; remove infected plants; manage whiteflies.",
+    "treatmentNe": "उपचार छैन; संक्रमित बोटहरू हटाउनुहोस्; सेतो झिँगा व्यवस्थापन गर्नुहोस्।"
   },
   "Tomato___Tomato_mosaic_virus": {
     "slug": "tomato_mosaic_virus",
     "name": "Tomato mosaic virus",
+    "nameNe": "गोलभेंडाको टाटेपाटे भाइरस रोग",
     "symptoms": "Mottled light/dark green mosaic pattern; leaf distortion; reduced growth.",
+    "symptomsNe": "हल्का/गाढा हरियो टाटेपाटे ढाँचा; पात विकृत हुन्छ; बोट ठिक्क बढ्दैन।",
     "prevention": "Use resistant varieties, sanitize hands/tools, avoid tobacco contamination.",
-    "treatment": "No cure; remove infected plants to reduce spread."
+    "preventionNe": "प्रतिरोधी जातहरू प्रयोग गर्नुहोस्, हात/औजार सफा राख्नुहोस्, तमाखु सम्पर्कबाट जोगाउनुहोस्।",
+    "treatment": "No cure; remove infected plants to reduce spread.",
+    "treatmentNe": "उपचार छैन; फैलावट कम गर्न संक्रमित बोटहरू हटाउनुहोस्।"
   },
   "Tomato___healthy": {
     "slug": "healthy",
     "name": "Healthy",
+    "nameNe": "स्वस्थ गोलभेंडा बोट",
     "symptoms": "No visible disease symptoms; leaf is uniformly green and intact.",
+    "symptomsNe": "कुनै रोगको लक्षण देखिँदैन; पात एकनासको हरियो र सम्पूर्ण छ।",
     "prevention": "Maintain good nutrition, irrigation, and pest monitoring.",
-    "treatment": "No treatment needed."
+    "preventionNe": "राम्रो पोषण, सिँचाइ र किरा अनुगमन कायम राख्नुहोस्।",
+    "treatment": "No treatment needed.",
+    "treatmentNe": "उपचारको आवश्यकता छैन।"
   }
 }
 ================================================================================
@@ -1197,8 +1252,8 @@ Extension: .py
 Language: python
 Location: ios/Flutter/ephemeral/flutter_lldb_helper.py
 Relative Path: ios/Flutter/ephemeral
-Created: 2026-02-19 14:28:55 (Asia/Katmandu / GMT+06:45)
-Modified: 2026-02-19 14:28:55 (Asia/Katmandu / GMT+06:45)
+Created: 2026-04-01 11:34:21 (Asia/Katmandu / GMT+06:45)
+Modified: 2026-04-01 11:34:21 (Asia/Katmandu / GMT+06:45)
 MD5: 98fc75412162af387e2e3461e4e58094
 SHA256: 05cfe3977fdee593efad2049a4f62d374e55c69cedc8aabeee5566b37acb8384
 Encoding: ASCII
@@ -1258,8 +1313,8 @@ Extension: .sh
 Language: bash
 Location: ios/Flutter/flutter_export_environment.sh
 Relative Path: ios/Flutter
-Created: 2026-02-19 13:43:48 (Asia/Katmandu / GMT+06:45)
-Modified: 2026-02-19 14:28:55 (Asia/Katmandu / GMT+06:45)
+Created: 2026-04-01 11:34:21 (Asia/Katmandu / GMT+06:45)
+Modified: 2026-04-01 11:34:21 (Asia/Katmandu / GMT+06:45)
 MD5: dc32c03c6f2986b4df4a9f0940edd414
 SHA256: b66ace6c8ccefd2fba24d118c9d8a915ce06e396b6466d438721f9037c72a8b7
 Encoding: ASCII
@@ -1679,15 +1734,15 @@ FILE: ios/Runner/GeneratedPluginRegistrant.m
 
 FILE INFORMATION:
 ----------------------------------------
-Size: 1.27 KB
+Size: 1.53 KB
 Extension: .m
 Language: text
 Location: ios/Runner/GeneratedPluginRegistrant.m
 Relative Path: ios/Runner
 Created: 2026-01-11 10:45:35 (Asia/Katmandu / GMT+06:45)
-Modified: 2026-01-13 08:33:17 (Asia/Katmandu / GMT+06:45)
-MD5: 5eb312d58538a89e70b7dd8f8a75cfd7
-SHA256: 28b940941f52808989764cf7d039cc3be41356d9831e5367825b6befdc941cac
+Modified: 2026-03-31 09:39:03 (Asia/Katmandu / GMT+06:45)
+MD5: 0e5aab3a56da53340d48b694438e70b3
+SHA256: 61e4483a84dc2c9c59cd76b1b80ba3b1705a6ec700ddccd4d1561d9cd3560fc2
 Encoding: ASCII
 
 FILE CONTENT:
@@ -1704,6 +1759,12 @@ FILE CONTENT:
 #import <camera_avfoundation/CameraPlugin.h>
 #else
 @import camera_avfoundation;
+#endif
+
+#if __has_include(<connectivity_plus/ConnectivityPlusPlugin.h>)
+#import <connectivity_plus/ConnectivityPlusPlugin.h>
+#else
+@import connectivity_plus;
 #endif
 
 #if __has_include(<flutter_native_splash/FlutterNativeSplashPlugin.h>)
@@ -1728,6 +1789,7 @@ FILE CONTENT:
 
 + (void)registerWithRegistry:(NSObject<FlutterPluginRegistry>*)registry {
   [CameraPlugin registerWithRegistrar:[registry registrarForPlugin:@"CameraPlugin"]];
+  [ConnectivityPlusPlugin registerWithRegistrar:[registry registrarForPlugin:@"ConnectivityPlusPlugin"]];
   [FlutterNativeSplashPlugin registerWithRegistrar:[registry registrarForPlugin:@"FlutterNativeSplashPlugin"]];
   [FLTImagePickerPlugin registerWithRegistrar:[registry registrarForPlugin:@"FLTImagePickerPlugin"]];
   [SharedPreferencesPlugin registerWithRegistrar:[registry registrarForPlugin:@"SharedPreferencesPlugin"]];
@@ -1847,7 +1909,9 @@ BINARY/EXCLUDED FILES (not included in text content)
 - lib/core/api_client.dart
 - lib/core/config.dart
 - lib/core/connectivity_service.dart
+- lib/core/error_handler.dart
 - lib/core/guidance_cache.dart
+- lib/core/language_provider.dart
 - lib/core/local_scan_queue.dart
 - lib/core/offline_banner.dart
 - lib/core/offline_disease_service.dart
@@ -1876,6 +1940,16 @@ BINARY/EXCLUDED FILES (not included in text content)
 - lib/features/scan/result_screen.dart
 - lib/features/scan/scan_screen.dart
 - lib/features/scan/tflite_service.dart
+
+
+================================================================================
+BINARY/EXCLUDED FILES (not included in text content)
+================================================================================
+- lib/l10n/app_en.arb
+- lib/l10n/app_localizations_en.dart
+- lib/l10n/app_localizations_ne.dart
+- lib/l10n/app_localizations.dart
+- lib/l10n/app_ne.arb
 
 
 ================================================================================
@@ -2358,8 +2432,8 @@ Extension: .sh
 Language: bash
 Location: macos/Flutter/ephemeral/flutter_export_environment.sh
 Relative Path: macos/Flutter/ephemeral
-Created: 2026-02-19 14:28:55 (Asia/Katmandu / GMT+06:45)
-Modified: 2026-02-19 14:28:55 (Asia/Katmandu / GMT+06:45)
+Created: 2026-04-01 11:34:21 (Asia/Katmandu / GMT+06:45)
+Modified: 2026-04-01 11:34:21 (Asia/Katmandu / GMT+06:45)
 MD5: dd0b2baea180a16c73f3691b992eb5b3
 SHA256: 2c1426788f3e383238ec933fa5d8970f48ddea627e36a72b3108494399131903
 Encoding: ASCII
@@ -2394,15 +2468,15 @@ FILE: macos/Flutter/GeneratedPluginRegistrant.swift
 
 FILE INFORMATION:
 ----------------------------------------
-Size: 399 B
+Size: 521 B
 Extension: .swift
 Language: swift
 Location: macos/Flutter/GeneratedPluginRegistrant.swift
 Relative Path: macos/Flutter
 Created: 2026-01-11 10:45:35 (Asia/Katmandu / GMT+06:45)
-Modified: 2026-01-12 11:20:35 (Asia/Katmandu / GMT+06:45)
-MD5: 5af092373aa4ba39e6c524df1acd2396
-SHA256: 264502e5f56fbb2277d1a93c23e877cfed2467fe1d6676d372136c5f9d4e8b11
+Modified: 2026-03-31 09:39:03 (Asia/Katmandu / GMT+06:45)
+MD5: 714c97aa115c49390cb4467bf44c6bb5
+SHA256: 74c1767aa0d5b535158a9cf0fa77bacad00ad47c7a8d4402209e2e9759a001d1
 Encoding: ASCII
 
 FILE CONTENT:
@@ -2414,10 +2488,12 @@ FILE CONTENT:
 import FlutterMacOS
 import Foundation
 
+import connectivity_plus
 import file_selector_macos
 import shared_preferences_foundation
 
 func RegisterGeneratedPlugins(registry: FlutterPluginRegistry) {
+  ConnectivityPlusPlugin.register(with: registry.registrar(forPlugin: "ConnectivityPlusPlugin"))
   FileSelectorPlugin.register(with: registry.registrar(forPlugin: "FileSelectorPlugin"))
   SharedPreferencesPlugin.register(with: registry.registrar(forPlugin: "SharedPreferencesPlugin"))
 }
@@ -3107,15 +3183,15 @@ FILE: windows/flutter/generated_plugins.cmake
 
 FILE INFORMATION:
 ----------------------------------------
-Size: 784 B
+Size: 804 B
 Extension: .cmake
 Language: text
 Location: windows/flutter/generated_plugins.cmake
 Relative Path: windows/flutter
 Created: 2026-01-11 10:45:35 (Asia/Katmandu / GMT+06:45)
-Modified: 2026-01-12 11:20:35 (Asia/Katmandu / GMT+06:45)
-MD5: abf130d2ac6facea436b409810cdaf35
-SHA256: f6fdf0b90372283dd4f6108546b6d14ada86fbf89223547fb5c701454a035a1d
+Modified: 2026-03-31 09:39:03 (Asia/Katmandu / GMT+06:45)
+MD5: da90ca00bcf0dabf2c7e780f46114dee
+SHA256: e36fd2f1c5b2a554a7fa1414939af6937c79bf4bafc11affd7849a19e9058286
 Encoding: ASCII
 
 FILE CONTENT:
@@ -3125,6 +3201,7 @@ FILE CONTENT:
 #
 
 list(APPEND FLUTTER_PLUGIN_LIST
+  connectivity_plus
   file_selector_windows
 )
 
@@ -4271,20 +4348,45 @@ linter:
 
 
 ================================================================================
+FILE: l10n.yaml
+================================================================================
+
+FILE INFORMATION:
+----------------------------------------
+Size: 98 B
+Extension: .yaml
+Language: yaml
+Location: l10n.yaml
+Relative Path: root
+Created: 2026-03-31 12:35:27 (Asia/Katmandu / GMT+06:45)
+Modified: 2026-03-31 12:45:06 (Asia/Katmandu / GMT+06:45)
+MD5: 5a675900d80a58333293150ebd4095f0
+SHA256: f042c4a4619d3445aa044d285b5289f8a01c73cba18873333dcf6b35aa2796cd
+Encoding: ASCII
+
+FILE CONTENT:
+----------------------------------------
+arb-dir: lib/l10n
+template-arb-file: app_en.arb
+output-localization-file: app_localizations.dart
+================================================================================
+
+
+================================================================================
 FILE: pubspec.lock
 ================================================================================
 
 FILE INFORMATION:
 ----------------------------------------
-Size: 19.73 KB
+Size: 21 KB
 Extension: .lock
 Language: text
 Location: pubspec.lock
 Relative Path: root
 Created: 2026-01-11 10:45:35 (Asia/Katmandu / GMT+06:45)
-Modified: 2026-01-28 11:41:23 (Asia/Katmandu / GMT+06:45)
-MD5: 1f5d1912c457eb88b5646b2b61dcd5c4
-SHA256: 17e8759def87e3a773086f82130bc11e31e28afbc4acd6c4ae4023b547458635
+Modified: 2026-03-31 09:39:03 (Asia/Katmandu / GMT+06:45)
+MD5: 6dcf4616ddc6e171785f5a5c62492296
+SHA256: db955c73f47f6c0203027ba9f55861cabfb12628df98ff3245aedf4ee8154824
 Encoding: ASCII
 
 FILE CONTENT:
@@ -4412,6 +4514,22 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "1.19.1"
+  connectivity_plus:
+    dependency: "direct main"
+    description:
+      name: connectivity_plus
+      sha256: b5e72753cf63becce2c61fd04dfe0f1c430cc5278b53a1342dc5ad839eab29ec
+      url: "https://pub.dev"
+    source: hosted
+    version: "6.1.5"
+  connectivity_plus_platform_interface:
+    dependency: transitive
+    description:
+      name: connectivity_plus_platform_interface
+      sha256: "3c09627c536d22fd24691a905cdd8b14520de69da52c7a97499c8be5284a32ed"
+      url: "https://pub.dev"
+    source: hosted
+    version: "2.1.0"
   cross_file:
     dependency: transitive
     description:
@@ -4436,6 +4554,14 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "1.0.2"
+  dbus:
+    dependency: transitive
+    description:
+      name: dbus
+      sha256: d0c98dcd4f5169878b6cf8f6e0a52403a9dff371a3e2f019697accbf6f44a270
+      url: "https://pub.dev"
+    source: hosted
+    version: "0.7.12"
   fake_async:
     dependency: transitive
     description:
@@ -4513,6 +4639,11 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "3.0.2"
+  flutter_localizations:
+    dependency: "direct main"
+    description: flutter
+    source: sdk
+    version: "0.0.0"
   flutter_native_splash:
     dependency: "direct dev"
     description:
@@ -4635,6 +4766,14 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "0.2.2"
+  intl:
+    dependency: transitive
+    description:
+      name: intl
+      sha256: "3df61194eb431efc39c4ceba583b95633a403f46c9fd341e550ce0bfa50e9aa5"
+      url: "https://pub.dev"
+    source: hosted
+    version: "0.20.2"
   json_annotation:
     dependency: transitive
     description:
@@ -4707,6 +4846,14 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "2.0.0"
+  nm:
+    dependency: transitive
+    description:
+      name: nm
+      sha256: "2c9aae4127bdc8993206464fcc063611e0e36e72018696cd9631023a31b24254"
+      url: "https://pub.dev"
+    source: hosted
+    version: "0.5.0"
   path:
     dependency: transitive
     description:
@@ -4981,15 +5128,15 @@ FILE: pubspec.yaml
 
 FILE INFORMATION:
 ----------------------------------------
-Size: 1.11 KB
+Size: 1.18 KB
 Extension: .yaml
 Language: yaml
 Location: pubspec.yaml
 Relative Path: root
 Created: 2026-01-11 10:45:34 (Asia/Katmandu / GMT+06:45)
-Modified: 2026-03-30 13:09:55 (Asia/Katmandu / GMT+06:45)
-MD5: 09a99bbc9e12629343f5b03c46f91557
-SHA256: ca6e97d10d7cae6f64cdb2be5c1172f19b46489439f6b0b02c7d7975a20ad014
+Modified: 2026-03-31 09:38:59 (Asia/Katmandu / GMT+06:45)
+MD5: 55b748b26d9eaa95cc1e5ddfcae3da43
+SHA256: 9694e6cb281cb27e5666e9f5455f5c5f55a9219e719f01763b6002d3f921c029
 Encoding: ASCII
 
 FILE CONTENT:
@@ -5005,6 +5152,8 @@ environment:
 
 dependencies:
   flutter:
+    sdk: flutter
+  flutter_localizations:
     sdk: flutter
 
   # Camera + gallery
@@ -5026,18 +5175,18 @@ dev_dependencies:
   flutter_test:
     sdk: flutter
   flutter_lints: ^3.0.0
-
   flutter_launcher_icons: ^0.13.1
   flutter_native_splash: ^2.4.1
 
 flutter:
+  generate: true
   uses-material-design: true
 
   assets:
-  - assets/models/leafshield_model.tflite
-  - assets/icon/icon.png
-  - assets/splash/brand.png
-  - assets/data/diseases.json
+    - assets/models/leafshield_model.tflite
+    - assets/icon/icon.png
+    - assets/splash/brand.png
+    - assets/data/diseases.json
 
 flutter_launcher_icons:
   android: true

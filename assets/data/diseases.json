@@ -2,71 +2,111 @@
   "Tomato___Bacterial_spot": {
     "slug": "bacterial_spot",
     "name": "Bacterial spot",
+    "nameNe": "गोलभेंडाको ब्याक्टेरियल दाग रोग",
     "symptoms": "Small water-soaked spots on leaves that turn dark brown/black; may have yellow halo.",
+    "symptomsNe": "पातमा सानो पानी भिजेको दाग देखिन्छ जुन गाढा खैरो/कालो हुन्छ; पहेँलो घेरा हुन सक्छ।",
     "prevention": "Use disease-free seeds, avoid overhead irrigation, rotate crops, sanitize tools.",
-    "treatment": "Remove infected leaves; copper-based sprays may help; follow local agriculture guidance."
+    "preventionNe": "रोगमुक्त बीउ प्रयोग गर्नुहोस्, माथिबाट सिँचाइ नगर्नुहोस्, बाली फेरबदल गर्नुहोस्, औजार सफा राख्नुहोस्।",
+    "treatment": "Remove infected leaves; copper-based sprays may help; follow local agriculture guidance.",
+    "treatmentNe": "संक्रमित पातहरू हटाउनुहोस्; तामाको स्प्रे उपयोगी हुन सक्छ; स्थानीय कृषि मार्गदर्शन पालना गर्नुहोस्।"
   },
   "Tomato___Early_blight": {
     "slug": "early_blight",
     "name": "Early blight",
+    "nameNe": "गोलभेंडाको छिटो डढुवा रोग",
     "symptoms": "Brown circular lesions with concentric rings ('target' pattern), usually on older leaves.",
+    "symptomsNe": "पुराना पातमा गोलाकार खैरो दाग देखिन्छ जसमा एकाग्र घेराहरू हुन्छन् (लक्ष्य ढाँचा)।",
     "prevention": "Crop rotation, mulch to reduce soil splash, proper spacing for airflow.",
-    "treatment": "Remove infected leaves; apply recommended fungicide if severe; avoid wetting foliage."
+    "preventionNe": "बाली फेरबदल गर्नुहोस्, माटो छर्किनु कम गर्न मल्च प्रयोग गर्नुहोस्, हावा आवागमनको लागि उचित दूरी राख्नुहोस्।",
+    "treatment": "Remove infected leaves; apply recommended fungicide if severe; avoid wetting foliage.",
+    "treatmentNe": "संक्रमित पातहरू हटाउनुहोस्; गम्भीर भए सिफारिस गरिएको ढुसीनाशक प्रयोग गर्नुहोस्; पात भिजाउनु नगर्नुहोस्।"
   },
   "Tomato___Late_blight": {
     "slug": "late_blight",
     "name": "Late blight",
+    "nameNe": "गोलभेंडाको ढिलो डढुवा रोग",
     "symptoms": "Large irregular dark lesions, often with pale border; white fungal growth under leaf in humid conditions.",
+    "symptomsNe": "ठूलो अनियमित गाढा दाग, प्रायः फिक्का किनारा सहित; आर्द्र अवस्थामा पातको तल सेतो ढुसी उम्रन्छ।",
     "prevention": "Avoid overhead watering, improve airflow, remove volunteer plants, monitor weather.",
-    "treatment": "Remove infected plants/leaves; apply recommended fungicide early; consult local extension."
+    "preventionNe": "माथिबाट पानी नहाल्नुहोस्, हावा आवागमन सुधार गर्नुहोस्, अनावश्यक बोटहरू हटाउनुहोस्, मौसम अनुगमन गर्नुहोस्।",
+    "treatment": "Remove infected plants/leaves; apply recommended fungicide early; consult local extension.",
+    "treatmentNe": "संक्रमित बोट/पातहरू हटाउनुहोस्; चाँडै सिफारिस गरिएको ढुसीनाशक प्रयोग गर्नुहोस्; स्थानीय कृषि कार्यालयसँग परामर्श गर्नुहोस्।"
   },
   "Tomato___Leaf_Mold": {
     "slug": "leaf_mold",
     "name": "Leaf mold",
+    "nameNe": "गोलभेंडाको पातको ढुसी रोग",
     "symptoms": "Yellow spots on upper leaf surface; olive-green/brown mold on underside.",
+    "symptomsNe": "पातको माथिल्लो भागमा पहेँलो दाग; तल्लो भागमा जैतुन-हरियो/खैरो ढुसी।",
     "prevention": "Reduce humidity, improve ventilation, avoid overcrowding.",
-    "treatment": "Remove infected leaves; apply appropriate fungicide if needed."
+    "preventionNe": "आर्द्रता कम गर्नुहोस्, हावाको आवागमन सुधार गर्नुहोस्, बोटहरू धेरै नजिक नराख्नुहोस्।",
+    "treatment": "Remove infected leaves; apply appropriate fungicide if needed.",
+    "treatmentNe": "संक्रमित पातहरू हटाउनुहोस्; आवश्यक भए उपयुक्त ढुसीनाशक प्रयोग गर्नुहोस्।"
   },
   "Tomato___Septoria_leaf_spot": {
     "slug": "septoria_leaf_spot",
     "name": "Septoria leaf spot",
+    "nameNe": "गोलभेंडाको सेप्टोरिया पात दाग रोग",
     "symptoms": "Many small circular spots with dark border and light center; black dots may appear in spots.",
+    "symptomsNe": "गाढा किनारा र हल्का केन्द्र भएका धेरै सानो गोलाकार दागहरू; दागमा कालो थोप्लाहरू देखिन सक्छन्।",
     "prevention": "Remove plant debris, rotate crops, mulch, avoid overhead irrigation.",
-    "treatment": "Remove infected leaves; fungicide may be required in severe cases."
+    "preventionNe": "बिरुवाको अवशेष हटाउनुहोस्, बाली फेरबदल गर्नुहोस्, मल्च प्रयोग गर्नुहोस्, माथिबाट सिँचाइ नगर्नुहोस्।",
+    "treatment": "Remove infected leaves; fungicide may be required in severe cases.",
+    "treatmentNe": "संक्रमित पातहरू हटाउनुहोस्; गम्भीर अवस्थामा ढुसीनाशक आवश्यक हुन सक्छ।"
   },
   "Tomato___Spider_mites Two-spotted_spider_mite": {
     "slug": "spider_mites",
     "name": "Spider mites",
+    "nameNe": "गोलभेंडाको रातो माइट किरा",
     "symptoms": "Fine webbing; tiny yellow/white speckling; leaves may dry and drop.",
+    "symptomsNe": "महिन जालो; सानो पहेँलो/सेतो थोप्ला; पातहरू सुक्न र झर्न सक्छन्।",
     "prevention": "Keep field dust down, monitor undersides of leaves, encourage natural predators.",
-    "treatment": "Spray water on undersides; use miticide/soap if severe; follow local recommendations."
+    "preventionNe": "खेतमा धुलो कम राख्नुहोस्, पातको तल्लो भाग अनुगमन गर्नुहोस्, प्राकृतिक शिकारी किराहरूलाई प्रोत्साहन गर्नुहोस्।",
+    "treatment": "Spray water on undersides; use miticide/soap if severe; follow local recommendations.",
+    "treatmentNe": "तल्लो भागमा पानी छर्कनुहोस्; गम्भीर भए माइटनाशक/साबुन प्रयोग गर्नुहोस्; स्थानीय सिफारिस पालना गर्नुहोस्।"
   },
   "Tomato___Target_Spot": {
     "slug": "target_spot",
     "name": "Target spot",
+    "nameNe": "गोलभेंडाको गोलो दाग रोग",
     "symptoms": "Brown lesions with concentric rings; may resemble early blight but often smaller and more numerous.",
+    "symptomsNe": "एकाग्र घेरा भएका खैरो दागहरू; अर्ली ब्लाइट जस्तो देखिन सक्छ तर प्रायः सानो र धेरै संख्यामा हुन्छ।",
     "prevention": "Good airflow, remove infected debris, avoid wet foliage.",
-    "treatment": "Remove infected leaves; apply suitable fungicide if spreading."
+    "preventionNe": "राम्रो हावा आवागमन, संक्रमित अवशेष हटाउनुहोस्, पात भिजाउनु नगर्नुहोस्।",
+    "treatment": "Remove infected leaves; apply suitable fungicide if spreading.",
+    "treatmentNe": "संक्रमित पातहरू हटाउनुहोस्; फैलिरहेको भए उपयुक्त ढुसीनाशक प्रयोग गर्नुहोस्।"
   },
   "Tomato___Tomato_Yellow_Leaf_Curl_Virus": {
     "slug": "tomato_yellow_leaf_curl_virus",
     "name": "Tomato yellow leaf curl virus",
+    "nameNe": "गोलभेंडाको पात मुडिने भाइरस रोग",
     "symptoms": "Upward curling leaves, yellowing, stunted growth; often associated with whiteflies.",
+    "symptomsNe": "पातहरू माथितिर मुडिन्छन्, पहेँलिन्छन्, बोट ठिक्क बढ्दैन; प्रायः सेतो झिँगासँग सम्बन्धित।",
     "prevention": "Control whiteflies, use netting/reflective mulch, resistant varieties.",
-    "treatment": "No cure; remove infected plants; manage whiteflies."
+    "preventionNe": "सेतो झिँगा नियन्त्रण गर्नुहोस्, जाली/परावर्तक मल्च प्रयोग गर्नुहोस्, प्रतिरोधी जातहरू रोप्नुहोस्।",
+    "treatment": "No cure; remove infected plants; manage whiteflies.",
+    "treatmentNe": "उपचार छैन; संक्रमित बोटहरू हटाउनुहोस्; सेतो झिँगा व्यवस्थापन गर्नुहोस्।"
   },
   "Tomato___Tomato_mosaic_virus": {
     "slug": "tomato_mosaic_virus",
     "name": "Tomato mosaic virus",
+    "nameNe": "गोलभेंडाको टाटेपाटे भाइरस रोग",
     "symptoms": "Mottled light/dark green mosaic pattern; leaf distortion; reduced growth.",
+    "symptomsNe": "हल्का/गाढा हरियो टाटेपाटे ढाँचा; पात विकृत हुन्छ; बोट ठिक्क बढ्दैन।",
     "prevention": "Use resistant varieties, sanitize hands/tools, avoid tobacco contamination.",
-    "treatment": "No cure; remove infected plants to reduce spread."
+    "preventionNe": "प्रतिरोधी जातहरू प्रयोग गर्नुहोस्, हात/औजार सफा राख्नुहोस्, तमाखु सम्पर्कबाट जोगाउनुहोस्।",
+    "treatment": "No cure; remove infected plants to reduce spread.",
+    "treatmentNe": "उपचार छैन; फैलावट कम गर्न संक्रमित बोटहरू हटाउनुहोस्।"
   },
   "Tomato___healthy": {
     "slug": "healthy",
     "name": "Healthy",
+    "nameNe": "स्वस्थ गोलभेंडा बोट",
     "symptoms": "No visible disease symptoms; leaf is uniformly green and intact.",
+    "symptomsNe": "कुनै रोगको लक्षण देखिँदैन; पात एकनासको हरियो र सम्पूर्ण छ।",
     "prevention": "Maintain good nutrition, irrigation, and pest monitoring.",
-    "treatment": "No treatment needed."
+    "preventionNe": "राम्रो पोषण, सिँचाइ र किरा अनुगमन कायम राख्नुहोस्।",
+    "treatment": "No treatment needed.",
+    "treatmentNe": "उपचारको आवश्यकता छैन।"
   }
 }
