@@ -1,12 +1,10 @@
-# Flutter/Dart
+# ====================
+# Flutter / Dart
+# ====================
 .dart_tool/
 .packages
 .pub/
 build/
-
-# IDE
-.vscode/
-.idea/
 
 # Android
 android/.gradle/
@@ -22,9 +20,46 @@ ios/Flutter/Flutter.podspec
 ios/Flutter/Generated.xcconfig
 ios/Flutter/app.flx
 
-# Misc
+# Flutter web
+web/.dart_tool/
+
+# Misc OS files
 .DS_Store
 Thumbs.db
 
-# Secrets (if any)
+# IDE / editor
+.vscode/
+.idea/
+
+# ====================
+# Python / ML
+# ====================
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+
+# Secrets / environment
 .env
+.env.*
+
+# Generated / uploaded files
+uploads/
+
+# Model files
+*.h5
+*.tflite
+app/ai/models/
+app/models/
+
+# Datasets (do not push)
+app/ai/dataset/
+app/ai/processed_dataset/
+dataset/
+processed_dataset/
+
+# Logs / output files
+*.log
+*.txt
