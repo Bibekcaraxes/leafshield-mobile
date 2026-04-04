@@ -5,6 +5,9 @@ import 'config.dart';
 import 'token_store.dart';
 
 class ApiClient {
+  // ✅ Added timeout so app doesn't hang forever
+  static const _timeout = Duration(seconds: 10);
+
   static Uri _u(String path) => Uri.parse("${AppConfig.baseUrl}$path");
 
   static Future<Map<String, String>> _headers({required bool auth}) async {
@@ -25,16 +28,18 @@ class ApiClient {
   }) async {
     final headers = await _headers(auth: auth);
     headers["Content-Type"] = "application/json";
-    return http.post(_u(path), headers: headers, body: jsonEncode(body));
+    return http
+        .post(_u(path), headers: headers, body: jsonEncode(body))
+        .timeout(_timeout); // ✅
   }
 
   static Future<http.Response> get(String path, {bool auth = false}) async {
     final headers = await _headers(auth: auth);
-    return http.get(_u(path), headers: headers);
+    return http.get(_u(path), headers: headers).timeout(_timeout); // ✅
   }
 
   static Future<http.Response> delete(String path, {bool auth = false}) async {
     final headers = await _headers(auth: auth);
-    return http.delete(_u(path), headers: headers);
+    return http.delete(_u(path), headers: headers).timeout(_timeout); // ✅
   }
 }

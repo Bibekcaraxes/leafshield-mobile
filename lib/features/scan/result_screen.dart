@@ -39,8 +39,8 @@ class _ResultScreenState extends State<ResultScreen> {
   String? treatmentNe;
   bool _savedOffline = false;
 
-  static const double minGreenRatio = 0.08;
-  static const int invalidConfidenceCutoff = 55;
+  static const double minGreenRatio = 0.15;       // ✅ stricter leaf check
+  static const int invalidConfidenceCutoff = 50;  // ✅ slightly more lenient
   static const int lowConfidenceCutoff = 70;
   static const _dark = Color(0xFF0A3D0A);
   static const _mid = Color(0xFF2E7D32);
@@ -80,7 +80,6 @@ class _ResultScreenState extends State<ResultScreen> {
           final gRes = await ApiClient.get("/api/diseases/by-label/$encodedLabel");
           if (gRes.statusCode == 200) {
             final g = jsonDecode(gRes.body) as Map<String, dynamic>;
-            // Try offline JSON for Nepali fields since backend doesn't have them
             final offline = await OfflineDiseaseService.getByLabel(widget.modelLabel);
             if (offline != null) {
               _applyGuidance({...g, ...offline});
@@ -153,7 +152,9 @@ class _ResultScreenState extends State<ResultScreen> {
                     color: borderColor.withValues(alpha: 0.12),
                     borderRadius: BorderRadius.circular(8),
                   ),
-                  child: Center(child: Text(emoji, style: const TextStyle(fontSize: 14))),
+                  child: Center(
+                    child: Text(emoji, style: const TextStyle(fontSize: 14)),
+                  ),
                 ),
                 const SizedBox(width: 8),
                 Text(
@@ -170,7 +171,11 @@ class _ResultScreenState extends State<ResultScreen> {
             const SizedBox(height: 8),
             Text(
               body,
-              style: TextStyle(fontSize: 13, color: Colors.grey[700], height: 1.5),
+              style: TextStyle(
+                fontSize: 13,
+                color: Colors.grey[700],
+                height: 1.5,
+              ),
             ),
           ],
         ),
@@ -210,7 +215,9 @@ class _ResultScreenState extends State<ResultScreen> {
         iconTheme: const IconThemeData(color: _dark),
       ),
       body: loading
-          ? const Center(child: CircularProgressIndicator(color: Color(0xFF2E7D32)))
+          ? const Center(
+              child: CircularProgressIndicator(color: Color(0xFF2E7D32)),
+            )
           : ListView(
               padding: const EdgeInsets.all(14),
               children: [
@@ -233,11 +240,13 @@ class _ResultScreenState extends State<ResultScreen> {
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
                       Container(
-                        padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
+                        padding: const EdgeInsets.symmetric(
+                            horizontal: 10, vertical: 4),
                         decoration: BoxDecoration(
                           color: Colors.white.withValues(alpha: 0.15),
                           borderRadius: BorderRadius.circular(99),
-                          border: Border.all(color: Colors.white.withValues(alpha: 0.25)),
+                          border: Border.all(
+                              color: Colors.white.withValues(alpha: 0.25)),
                         ),
                         child: Text(
                           isInvalid
@@ -270,8 +279,11 @@ class _ResultScreenState extends State<ResultScreen> {
                               borderRadius: BorderRadius.circular(99),
                               child: LinearProgressIndicator(
                                 value: confPct / 100,
-                                backgroundColor: Colors.white.withValues(alpha: 0.2),
-                                valueColor: const AlwaysStoppedAnimation<Color>(Colors.white),
+                                backgroundColor:
+                                    Colors.white.withValues(alpha: 0.2),
+                                valueColor:
+                                    const AlwaysStoppedAnimation<Color>(
+                                        Colors.white),
                                 minHeight: 6,
                               ),
                             ),
@@ -299,15 +311,22 @@ class _ResultScreenState extends State<ResultScreen> {
                     padding: const EdgeInsets.all(12),
                     decoration: BoxDecoration(
                       color: Colors.orange.withValues(alpha: 0.10),
-                      border: Border.all(color: Colors.orange.withValues(alpha: 0.4)),
+                      border: Border.all(
+                          color: Colors.orange.withValues(alpha: 0.4)),
                       borderRadius: BorderRadius.circular(12),
                     ),
                     child: Row(
                       children: [
-                        const Icon(Icons.wifi_off, size: 16, color: Colors.orange),
+                        const Icon(Icons.wifi_off,
+                            size: 16, color: Colors.orange),
                         const SizedBox(width: 8),
-                        Expanded(child: Text(l.savedOffline,
-                            style: const TextStyle(fontWeight: FontWeight.w600, fontSize: 12))),
+                        Expanded(
+                          child: Text(
+                            l.savedOffline,
+                            style: const TextStyle(
+                                fontWeight: FontWeight.w600, fontSize: 12),
+                          ),
+                        ),
                       ],
                     ),
                   ),
@@ -317,7 +336,8 @@ class _ResultScreenState extends State<ResultScreen> {
                     padding: const EdgeInsets.all(14),
                     decoration: BoxDecoration(
                       color: Colors.red.withValues(alpha: 0.08),
-                      border: Border.all(color: Colors.red.withValues(alpha: 0.3)),
+                      border: Border.all(
+                          color: Colors.red.withValues(alpha: 0.3)),
                       borderRadius: BorderRadius.circular(14),
                     ),
                     child: Row(
@@ -325,8 +345,11 @@ class _ResultScreenState extends State<ResultScreen> {
                         const Text('⚠️', style: TextStyle(fontSize: 20)),
                         const SizedBox(width: 10),
                         Expanded(
-                          child: Text(l.invalidImageDesc,
-                              style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 13)),
+                          child: Text(
+                            l.invalidImageDesc,
+                            style: const TextStyle(
+                                fontWeight: FontWeight.w700, fontSize: 13),
+                          ),
                         ),
                       ],
                     ),
@@ -336,7 +359,8 @@ class _ResultScreenState extends State<ResultScreen> {
                     padding: const EdgeInsets.all(14),
                     decoration: BoxDecoration(
                       color: Colors.orange.withValues(alpha: 0.08),
-                      border: Border.all(color: Colors.orange.withValues(alpha: 0.3)),
+                      border: Border.all(
+                          color: Colors.orange.withValues(alpha: 0.3)),
                       borderRadius: BorderRadius.circular(14),
                     ),
                     child: Row(
@@ -344,8 +368,11 @@ class _ResultScreenState extends State<ResultScreen> {
                         const Text('⚠️', style: TextStyle(fontSize: 20)),
                         const SizedBox(width: 10),
                         Expanded(
-                          child: Text(l.lowConfidence,
-                              style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 13)),
+                          child: Text(
+                            l.lowConfidence,
+                            style: const TextStyle(
+                                fontWeight: FontWeight.w700, fontSize: 13),
+                          ),
                         ),
                       ],
                     ),
@@ -354,19 +381,32 @@ class _ResultScreenState extends State<ResultScreen> {
                 if (!isInvalid) ...[
                   const SizedBox(height: 4),
                   if (displaySymptoms != null)
-                    _infoCard('🔍', l.symptoms.toUpperCase(),
-                        displaySymptoms, const Color(0xFFE53935)),
+                    _infoCard(
+                      '🔍',
+                      l.symptoms.toUpperCase(),
+                      displaySymptoms,
+                      const Color(0xFFE53935),
+                    ),
                   if (displayPrevention != null)
-                    _infoCard('🛡️', l.prevention.toUpperCase(),
-                        displayPrevention, const Color(0xFFFB8C00)),
+                    _infoCard(
+                      '🛡️',
+                      l.prevention.toUpperCase(),
+                      displayPrevention,
+                      const Color(0xFFFB8C00),
+                    ),
                   if (displayTreatment != null)
-                    _infoCard('💊', l.treatment.toUpperCase(),
-                        displayTreatment, const Color(0xFF43A047)),
+                    _infoCard(
+                      '💊',
+                      l.treatment.toUpperCase(),
+                      displayTreatment,
+                      const Color(0xFF43A047),
+                    ),
                 ],
 
                 if (error != null) ...[
                   const SizedBox(height: 12),
-                  Text(error!, style: const TextStyle(color: Colors.red)),
+                  Text(error!,
+                      style: const TextStyle(color: Colors.red)),
                 ],
               ],
             ),

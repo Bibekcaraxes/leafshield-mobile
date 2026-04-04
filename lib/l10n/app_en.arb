@@ -62,5 +62,10 @@
   "errorScanFailed": "Scan failed. Please try again with a clear leaf photo.",
   "errorLoadFailed": "Could not load data. Please check your connection.",
   "tryAgain": "Try Again",
-  "goToLogin": "Go to Login"
+ "goToLogin": "Go to Login",
+  "scanCamera": "Scan (Camera)",
+  "scanGallery": "Scan (Gallery)",
+  "openingGallery": "Opening gallery...",
+  "processing": "Processing...",
+  "capture": "Capture"
 }

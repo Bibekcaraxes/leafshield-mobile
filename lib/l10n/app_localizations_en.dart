@@ -209,4 +209,19 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get goToLogin => 'Go to Login';
+
+  @override
+  String get scanCamera => 'Scan (Camera)';
+
+  @override
+  String get scanGallery => 'Scan (Gallery)';
+
+  @override
+  String get openingGallery => 'Opening gallery...';
+
+  @override
+  String get processing => 'Processing...';
+
+  @override
+  String get capture => 'Capture';
 }

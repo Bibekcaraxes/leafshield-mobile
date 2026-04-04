@@ -25,9 +25,17 @@ class TfliteService {
 
   static Future<void> init() async {
     if (_interpreter != null) return;
-    _interpreter = await Interpreter.fromAsset(
-      "assets/models/leafshield_model.tflite",
-    );
+    try {
+      final options = InterpreterOptions()..threads = 2;
+      _interpreter = await Interpreter.fromAsset(
+        "assets/models/leafshield_model.tflite",
+        options: options,
+      );
+      print("✅ TFLite model loaded successfully");
+    } catch (e) {
+      print("❌ TFLite error: $e");
+      rethrow;
+    }
   }
 
   static double _computeGreenRatio(img.Image image) {
@@ -74,12 +82,12 @@ class TfliteService {
 
     final resized = img.copyResize(decoded, width: inputW, height: inputH);
 
-    // Float input: BGR order, normalized 0..1
+    // ✅ Fixed: RGB order
     final input = List.generate(1, (_) {
       return List.generate(inputH, (y) {
         return List.generate(inputW, (x) {
           final p = resized.getPixel(x, y);
-          return [p.b / 255.0, p.g / 255.0, p.r / 255.0]; // BGR
+          return [p.r / 255.0, p.g / 255.0, p.b / 255.0];
         });
       });
     });
@@ -90,7 +98,8 @@ class TfliteService {
     final output = List.generate(1, (_) => List.filled(numClasses, 0.0));
     interpreter.run(input, output);
 
-    final probs = (output[0] as List).map((e) => (e as num).toDouble()).toList();
+    final probs =
+        (output[0] as List).map((e) => (e as num).toDouble()).toList();
 
     int bestIdx = 0;
     double bestVal = -1e18;
@@ -101,7 +110,8 @@ class TfliteService {
       }
     }
 
-    final label = bestIdx < modelLabels.length ? modelLabels[bestIdx] : "unknown";
+    final label =
+        bestIdx < modelLabels.length ? modelLabels[bestIdx] : "unknown";
     final confidence = max(0.0, min(1.0, bestVal));
 
     return Prediction(

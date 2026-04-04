@@ -3,14 +3,13 @@ import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:leafshield_tomato_ai/l10n/app_localizations.dart';
 import 'package:leafshield_tomato_ai/core/language_provider.dart';
 import 'package:leafshield_tomato_ai/core/theme.dart';
-import 'package:leafshield_tomato_ai/features/scan/tflite_service.dart';
 import 'package:leafshield_tomato_ai/splash_screen.dart';
 
 final languageProvider = LanguageProvider();
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
-  await TfliteService.init();
+  // ✅ Removed TfliteService.init() — loads lazily on first scan instead
   runApp(const MyApp());
 }
 
@@ -51,3 +50,4 @@ class _MyAppState extends State<MyApp> {
     );
   }
 }
+

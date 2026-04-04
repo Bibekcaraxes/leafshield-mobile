@@ -475,6 +475,36 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Go to Login'**
   String get goToLogin;
+
+  /// No description provided for @scanCamera.
+  ///
+  /// In en, this message translates to:
+  /// **'Scan (Camera)'**
+  String get scanCamera;
+
+  /// No description provided for @scanGallery.
+  ///
+  /// In en, this message translates to:
+  /// **'Scan (Gallery)'**
+  String get scanGallery;
+
+  /// No description provided for @openingGallery.
+  ///
+  /// In en, this message translates to:
+  /// **'Opening gallery...'**
+  String get openingGallery;
+
+  /// No description provided for @processing.
+  ///
+  /// In en, this message translates to:
+  /// **'Processing...'**
+  String get processing;
+
+  /// No description provided for @capture.
+  ///
+  /// In en, this message translates to:
+  /// **'Capture'**
+  String get capture;
 }
 
 class _AppLocalizationsDelegate

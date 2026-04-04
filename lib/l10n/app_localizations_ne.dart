@@ -211,4 +211,19 @@ class AppLocalizationsNe extends AppLocalizations {
 
   @override
   String get goToLogin => 'लगइनमा जानुहोस्';
+
+  @override
+  String get scanCamera => 'क्यामेरा स्क्यान';
+
+  @override
+  String get scanGallery => 'ग्यालरी स्क्यान';
+
+  @override
+  String get openingGallery => 'ग्यालरी खोल्दै...';
+
+  @override
+  String get processing => 'प्रशोधन गर्दै...';
+
+  @override
+  String get capture => 'खिच्नुहोस्';
 }

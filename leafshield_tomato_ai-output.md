@@ -3,7 +3,7 @@
 ## 📊 Project Information
 
 - **Project Name**: `leafshield_tomato_ai`
-- **Generated On**: 2026-04-01 11:46:35 (Asia/Katmandu / GMT+06:45)
+- **Generated On**: 2026-04-04 05:08:16 (Asia/Katmandu / GMT+06:45)
 - **Total Files Processed**: 184
 - **Export Tool**: Easy Whole Project to Single Text File for LLMs v1.1.0
 - **Tool Author**: Jota / José Guilherme Pandolfi
@@ -92,7 +92,7 @@
 │   ├── 📁 icon/
 │   │   └── 📄 icon.png (942.11 KB)
 │   ├── 📁 models/
-│   │   └── 📄 leafshield_model.tflite (84.87 MB)
+│   │   └── 📄 leafshield_model.tflite (25.79 MB)
 │   └── 📁 splash/
 │       └── 📄 brand.png (1.41 MB)
 ├── 📁 ios/
@@ -160,7 +160,7 @@
 │       └── 📄 RunnerTests.swift (297 B)
 ├── 📁 lib/
 │   ├── 📁 core/
-│   │   ├── 📄 api_client.dart (1.24 KB)
+│   │   ├── 📄 api_client.dart (1.43 KB)
 │   │   ├── 📄 config.dart (84 B)
 │   │   ├── 📄 connectivity_service.dart (736 B)
 │   │   ├── 📄 error_handler.dart (1.6 KB)
@@ -180,21 +180,21 @@
 │   │   │   └── 📄 history_screen.dart (10.96 KB)
 │   │   └── 📁 scan/
 │   │       ├── 📄 model_labels.dart (364 B)
-│   │       ├── 📄 result_screen.dart (14.38 KB)
-│   │       ├── 📄 scan_screen.dart (4.63 KB)
-│   │       └── 📄 tflite_service.dart (2.9 KB)
+│   │       ├── 📄 result_screen.dart (15.39 KB)
+│   │       ├── 📄 scan_screen.dart (4.86 KB)
+│   │       └── 📄 tflite_service.dart (3.12 KB)
 │   ├── 📁 l10n/
-│   │   ├── 📄 app_en.arb (3.03 KB)
-│   │   ├── 📄 app_localizations_en.dart (3.94 KB)
-│   │   ├── 📄 app_localizations_ne.dart (6.41 KB)
-│   │   ├── 📄 app_localizations.dart (12.91 KB)
-│   │   └── 📄 app_ne.arb (6.38 KB)
+│   │   ├── 📄 app_en.arb (3.2 KB)
+│   │   ├── 📄 app_localizations_en.dart (5.28 KB)
+│   │   ├── 📄 app_localizations_ne.dart (8.77 KB)
+│   │   ├── 📄 app_localizations.dart (15.69 KB)
+│   │   └── 📄 app_ne.arb (6.68 KB)
 │   ├── 📁 ui/
 │   │   └── 📁 home/
 │   │       ├── 📄 disease_detail_screen.dart (11.74 KB)
 │   │       └── 📄 home_page.dart (20.73 KB)
 │   ├── 📄 app_shell.dart (3.95 KB)
-│   ├── 📄 main.dart (1.51 KB)
+│   ├── 📄 main.dart (1.48 KB)
 │   └── 📄 splash_screen.dart (5.71 KB)
 ├── 📁 linux/
 │   ├── 📁 flutter/
@@ -301,7 +301,7 @@
 ├── 📄 l10n.yaml (98 B)
 ├── 📄 leafshield_tomato_ai.iml (859 B)
 ├── 📄 pubspec.lock (21 KB)
-├── 📄 pubspec.yaml (1.18 KB)
+├── 📄 pubspec.yaml (1.04 KB)
 └── 📄 README.md (579 B)
 ```
 
@@ -380,7 +380,7 @@
 | Total Directories | 99 |
 | Text Files | 60 |
 | Binary Files | 124 |
-| Total Size | 90.93 MB |
+| Total Size | 31.86 MB |
 
 ### 📄 File Types Distribution
 
@@ -1299,8 +1299,8 @@ The following files were not included in the text content:
 - **Language**: `python`
 - **Location**: `ios/Flutter/ephemeral/flutter_lldb_helper.py`
 - **Relative Path**: `ios/Flutter/ephemeral`
-- **Created**: 2026-04-01 11:34:21 (Asia/Katmandu / GMT+06:45)
-- **Modified**: 2026-04-01 11:34:21 (Asia/Katmandu / GMT+06:45)
+- **Created**: 2026-04-04 05:04:06 (Asia/Katmandu / GMT+06:45)
+- **Modified**: 2026-04-04 05:04:06 (Asia/Katmandu / GMT+06:45)
 - **MD5**: `98fc75412162af387e2e3461e4e58094`
 - **SHA256**: `05cfe3977fdee593efad2049a4f62d374e55c69cedc8aabeee5566b37acb8384`
 - **Encoding**: ASCII
@@ -1360,7 +1360,7 @@ The following files were not included in the text content:
 - **Location**: `ios/Flutter/flutter_export_environment.sh`
 - **Relative Path**: `ios/Flutter`
 - **Created**: 2026-04-01 11:34:21 (Asia/Katmandu / GMT+06:45)
-- **Modified**: 2026-04-01 11:34:21 (Asia/Katmandu / GMT+06:45)
+- **Modified**: 2026-04-04 05:04:06 (Asia/Katmandu / GMT+06:45)
 - **MD5**: `dc32c03c6f2986b4df4a9f0940edd414`
 - **SHA256**: `b66ace6c8ccefd2fba24d118c9d8a915ce06e396b6466d438721f9037c72a8b7`
 - **Encoding**: ASCII
@@ -2462,8 +2462,8 @@ endif()
 - **Language**: `bash`
 - **Location**: `macos/Flutter/ephemeral/flutter_export_environment.sh`
 - **Relative Path**: `macos/Flutter/ephemeral`
-- **Created**: 2026-04-01 11:34:21 (Asia/Katmandu / GMT+06:45)
-- **Modified**: 2026-04-01 11:34:21 (Asia/Katmandu / GMT+06:45)
+- **Created**: 2026-04-04 05:04:06 (Asia/Katmandu / GMT+06:45)
+- **Modified**: 2026-04-04 05:04:06 (Asia/Katmandu / GMT+06:45)
 - **MD5**: `dd0b2baea180a16c73f3691b992eb5b3`
 - **SHA256**: `2c1426788f3e383238ec933fa5d8970f48ddea627e36a72b3108494399131903`
 - **Encoding**: ASCII
@@ -4390,9 +4390,9 @@ output-localization-file: app_localizations.dart
 - **Location**: `pubspec.lock`
 - **Relative Path**: `root`
 - **Created**: 2026-01-11 10:45:35 (Asia/Katmandu / GMT+06:45)
-- **Modified**: 2026-03-31 09:39:03 (Asia/Katmandu / GMT+06:45)
-- **MD5**: `6dcf4616ddc6e171785f5a5c62492296`
-- **SHA256**: `db955c73f47f6c0203027ba9f55861cabfb12628df98ff3245aedf4ee8154824`
+- **Modified**: 2026-04-04 05:04:08 (Asia/Katmandu / GMT+06:45)
+- **MD5**: `616a5de6513b47c7192e59bead626619`
+- **SHA256**: `9c7b1a5e7702b928d9bed588002f8147a7adcd51362271501c71f8ad23cc22ba`
 - **Encoding**: ASCII
 
 **File code content:**
@@ -5054,10 +5054,10 @@ packages:
     dependency: "direct main"
     description:
       name: tflite_flutter
-      sha256: "48e6fde2ad97162bb66a16a142f4c4698add9e8cd397ce9d1cc7451b55537ac1"
+      sha256: ffb8651fdb116ab0131d6dc47ff73883e0f634ad1ab12bb2852eef1bbeab4a6a
       url: "https://pub.dev"
     source: hosted
-    version: "0.11.0"
+    version: "0.10.4"
   typed_data:
     dependency: transitive
     description:
@@ -5133,15 +5133,15 @@ sdks:
 ### <a id="📄-pubspec-yaml"></a>📄 `pubspec.yaml`
 
 **File Info:**
-- **Size**: 1.18 KB
+- **Size**: 1.04 KB
 - **Extension**: `.yaml`
 - **Language**: `yaml`
 - **Location**: `pubspec.yaml`
 - **Relative Path**: `root`
 - **Created**: 2026-01-11 10:45:34 (Asia/Katmandu / GMT+06:45)
-- **Modified**: 2026-03-31 09:38:59 (Asia/Katmandu / GMT+06:45)
-- **MD5**: `55b748b26d9eaa95cc1e5ddfcae3da43`
-- **SHA256**: `9694e6cb281cb27e5666e9f5455f5c5f55a9219e719f01763b6002d3f921c029`
+- **Modified**: 2026-04-04 05:08:15 (Asia/Katmandu / GMT+06:45)
+- **MD5**: `8474b0609406fa1fc0f6092a2245634e`
+- **SHA256**: `57ba75a24df2c4099dae513e28e5f3b042090cd44742b3ad7b45a3a13790c98c`
 - **Encoding**: ASCII
 
 **File code content:**
@@ -5161,20 +5161,12 @@ dependencies:
     sdk: flutter
   flutter_localizations:
     sdk: flutter
-
-  # Camera + gallery
   camera: ^0.11.0+2
   image_picker: ^1.1.2
-
-  # TFLite inference + image processing
-  tflite_flutter: ^0.11.0
+  tflite_flutter: 0.11.0
   image: ^4.1.7
-
-  # Backend API + token storage
   http: ^1.2.2
   shared_preferences: ^2.2.3
-
-  # Connectivity (offline detection)
   connectivity_plus: ^6.0.3
 
 dev_dependencies:
@@ -5187,7 +5179,6 @@ dev_dependencies:
 flutter:
   generate: true
   uses-material-design: true
-
   assets:
     - assets/models/leafshield_model.tflite
     - assets/icon/icon.png

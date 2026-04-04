@@ -3,6 +3,7 @@ import 'dart:typed_data';
 import 'package:camera/camera.dart';
 import 'package:flutter/material.dart';
 import 'package:image_picker/image_picker.dart';
+import 'package:leafshield_tomato_ai/l10n/app_localizations.dart';
 
 import 'tflite_service.dart';
 import 'result_screen.dart';
@@ -27,12 +28,10 @@ class _ScanScreenState extends State<ScanScreen> {
   @override
   void initState() {
     super.initState();
-
     if (widget.mode == ScanMode.camera) {
       _initCamera();
     } else {
       _initializing = false;
-
       WidgetsBinding.instance.addPostFrameCallback((_) {
         _pickFromGallery();
       });
@@ -123,7 +122,12 @@ class _ScanScreenState extends State<ScanScreen> {
 
   @override
   Widget build(BuildContext context) {
-    final title = widget.mode == ScanMode.camera ? "Scan (Camera)" : "Scan (Gallery)";
+    final l = AppLocalizations.of(context)!; // ✅ Added localization
+
+    // ✅ Fixed: using localization instead of hardcoded English
+    final title = widget.mode == ScanMode.camera
+        ? l.scanCamera
+        : l.scanGallery;
 
     if (_initializing) {
       return Scaffold(
@@ -140,7 +144,7 @@ class _ScanScreenState extends State<ScanScreen> {
               ? const CircularProgressIndicator()
               : _error != null
                   ? Text(_error!, style: const TextStyle(color: Colors.red))
-                  : const Text("Opening gallery..."),
+                  : Text(l.openingGallery), // ✅ localized
         ),
       );
     }
@@ -167,7 +171,7 @@ class _ScanScreenState extends State<ScanScreen> {
               child: ElevatedButton.icon(
                 onPressed: _busy ? null : _captureFromCamera,
                 icon: const Icon(Icons.camera_alt),
-                label: Text(_busy ? "Processing..." : "Capture"),
+                label: Text(_busy ? l.processing : l.capture), // ✅ localized
               ),
             ),
           ),
